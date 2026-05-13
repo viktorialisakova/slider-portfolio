@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моё портфолио</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Слайдер -->
+    <section class="slider">
+        <div class="slides">
+            <div class="slide active"><img src="images/hatters.jpg"></div>
+            <div class="slide"><img src="images/IMG_2788.png"></div>
+            <div class="slide"><img src="images/photo.JPG"></div>
+        </div>
+        <button class="prev" onclick="changeSlide(-1)">‹</button>
+        <button class="next" onclick="changeSlide(1)">›</button>
+    </section>
+
+    <!-- Обо мне -->
+    <section class="about">
+        <h2>Обо мне</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Привет! Меня зовут Лисакова Виктория. Я — рекламщик с 2‑летним опытом работы. Специализируюсь на веб‑дизайне, брендинге и иллюстрациях. Моя цель — создавать красивые и функциональные решения, которые помогают бизнесу расти.</p>
+            </div>
+            <div class="about-skills">
+                <h3>Навыки</h3>
+                <ul>
+                    <li>Веб‑дизайн</li>
+                    <li>Фотография</li>
+                    <li>Графика</li>
+                    <li>Иллюстрации</li>
+                    <li>Photoshop, Figma</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Галерея работ -->
+    <section class="gallery">
+        <h2>Мои работы</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="images/Frame 1.png"></div>
+            <div class="gallery-item"><img src="images/Frame 2 (1).png"></div>
+            <div class="gallery-item"><img src="images/Frame 2 (3).png"></div>
+            <div class="gallery-item"><img src="images/Frame 3.png"></div>
+            <div class="gallery-item"><img src="images/Frame 7 (3).png"></div>
+            <div class="gallery-item"><img src="images/Frame 9 (3).png"></div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
